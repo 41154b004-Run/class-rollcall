@@ -32,11 +32,12 @@
    - 老師管理控制台與學生簽到介面整合在同一頁面中，可隨時切換檢視或同步對照。
    - *The teacher and student screens are on the same page.*
 
-## 計分與紀錄規則 / Scoring & Record Rules
+## 新增規則 / New Rule
 
-- **Rule 1**: 1 point is awarded for each attendance; no points are deducted for absences or lateness.
-  - 每次出席加 1 分；缺席或遲到不扣分。
-- **Rule 2**: Attendance records are saved in the teacher's and teaching assistant's calculation sheets after daily roll call, and are valid for one month (with a linked spreadsheet for easy review).
-  - 每日點名後，出席紀錄會儲存於老師與助教的計算表中，保存期限為一個月（並可連結試算表方便查閱）。
-- **Rule 3**: The more attendance records, the higher the ranking.
-  - 出席紀錄越多，排名越高。
+- **目前現況 (Current State)**：目前出席紀錄是依每個月記錄在試算表中。
+  - *Currently, attendance is recorded in a spreadsheet for each month.*
+- **希望變更 (Desired Change)**：需要在點名系統中加入連結（連結至該試算表）。
+  - *A link to the attendance system is needed.*
+- **原因 (Why)**：為了讓老師更方便搜尋與查閱紀錄。
+  - *To make it easier for teachers to search and review records.*
+- **我的 Fork (My Fork)**：https://github.com/41154b004-Run/class-rollcall
